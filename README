@@ -1,0 +1,81 @@
+Fake News Detector
+
+Ky projekt është një Fake News Detector i thjeshtë i ndërtuar me Python, Flask, dhe Scikit-learn. Ai merr një lajm nga përdoruesi dhe parashikon nëse është fake apo real.
+
+Përmbajtja e projektit
+
+fakenews/
+
+app.py : Flask backend
+
+templates/index.html : HTML form për inputin e lajmit
+
+static/ : opsionale, për CSS ose JS shtesë
+
+fake_news_model.pkl : modeli i trajnuar
+
+vectorizer.pkl : vectorizer për tekstin
+
+README.md : ky dokument
+
+Kërkesat
+
+Python 3.8 ose më lart
+
+Pip për menaxhimin e librarive
+
+Libraritë Python që duhet të instalohen:
+
+Flask
+
+scikit-learn
+
+nltk
+
+Hapat për instalim dhe run
+
+Clone repo-n nga GitHub:
+git clone https://github.com/username/fakenews.git
+cd fakenews
+
+Krijo një virtual environment (opsionale, por e rekomanduar):
+python -m venv venv
+
+Aktivizo virtual environment:
+
+Windows: venv\Scripts\activate
+
+Mac/Linux: source venv/bin/activate
+
+Instalo libraritë e nevojshme:
+pip install flask scikit-learn nltk
+
+Opsionale: nëse ke requirements.txt:
+pip install -r requirements.txt
+
+Shkarko NLTK stopwords (nëse nuk është instaluar):
+
+import nltk
+nltk.download('stopwords')
+
+Sigurohu që ke modelin dhe vectorizer-in të ruajtur në folder-in kryesor:
+
+fake_news_model.pkl
+
+vectorizer.pkl
+
+Si të run projektin
+
+Hap terminalin në folder-in kryesor të projektit.
+
+Run Flask server:
+python app.py
+
+Në terminal do të shohësh:
+
+- Running on http://127.0.0.1:5000/
+
+Hap browser dhe shkruaj:
+http://127.0.0.1:5000/
+
+Shkruaj një lajm në formën dhe kliko “Parashiko”. Rezultati do të shfaqet me probabilitet.
